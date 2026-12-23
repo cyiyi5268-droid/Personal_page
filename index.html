@@ -3,123 +3,90 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="林念君的可愛個人介紹頁。">
-  <title>林念君的可愛小天地 ♡</title>
+  <meta name="description" content="林念君的可愛個人介紹卡片。">
+  <title>林念君 ♡ 我的個人小卡</title>
   <style>
-    :root {
-      --purple:#a879c5; --deep:#80549b; --pink:#ee9bcf;
-      --pale:#fff1fb; --lav:#eadcf5; --line:#d9b9e7; --ink:#72527f;
-    }
+    :root{--purple:#9b70b5;--deep:#80558f;--pink:#ed9acb;--pale:#fff0fb;--lav:#ead8f4;--line:#d6a9d8;--ink:#76577e}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{
-      margin:0; min-height:100vh; color:var(--ink);
-      font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;
-      background:linear-gradient(135deg,#e9d9f4,#f9e8f7 55%,#e6e3f7);
-      line-height:1.7;
-    }
-    body:before{
-      content:"";position:fixed;inset:0;pointer-events:none;opacity:.38;
-      background-image:radial-gradient(#fff 2px,transparent 2px);background-size:24px 24px;
-    }
-    .page{position:relative;width:min(980px,calc(100% - 32px));margin:0 auto;padding:24px 0 30px}
-    .top{text-align:center;margin-bottom:20px}
-    .top h1{margin:0;color:#fff;text-shadow:2px 3px 0 #c99bd9;font-size:clamp(1.8rem,5vw,2.8rem);letter-spacing:.08em}
-    .top p{margin:2px 0;color:#916eaa;font-size:.9rem;font-weight:700}
-    .layout{display:grid;grid-template-columns:190px minmax(280px,1fr) 210px;gap:18px;align-items:center}
-    .side{display:grid;gap:14px}
-    .nav-link{
-      display:block;text-align:center;padding:14px 10px;background:#fff8ff;
-      border:3px solid #d9b4e8;border-radius:16px;color:#9865ac;
-      box-shadow:0 5px 0 #c99bd9;font-weight:900;font-size:1.05rem;
-      transition:transform .18s,background .18s;
-    }
-    .nav-link:nth-child(2){background:#fff8e9;border-color:#f0c9a6;color:#b78368;box-shadow:0 5px 0 #e7bd9e}
-    .nav-link:nth-child(3){background:#f5f0ff}
-    .nav-link:hover{transform:translateY(-3px)}
-    .profile{
-      background:rgba(255,249,255,.94);border:4px solid #d8b2e7;border-radius:34px;
-      padding:18px 22px 24px;text-align:center;box-shadow:0 8px 0 #c99bd9;
-    }
-    .portrait{
-      width:min(100%,270px);aspect-ratio:1/1;margin:0 auto 14px;
-      border:5px solid #fff;border-radius:27px;background:linear-gradient(145deg,#f7c8e8,#e2c9f5 60%,#c9d8f4);
-      display:grid;place-items:center;position:relative;overflow:hidden;
-      box-shadow:0 0 0 3px #dcb9e8;
-    }
-    .portrait:before,.portrait:after{content:"";position:absolute;background:#fff8; border-radius:50%}
-    .portrait:before{width:190px;height:190px;top:35px;left:calc(50% - 95px)}
-    .portrait:after{width:230px;height:35px;bottom:20px}
-    .avatar{position:relative;z-index:1;font-size:7rem;filter:drop-shadow(2px 4px 0 #b987c7)}
-    .portrait .spark{position:absolute;z-index:2;color:white;font-size:1.7rem}
-    .spark.one{top:18px;left:20px}.spark.two{right:18px;top:45px}.spark.three{bottom:48px;left:22px}
-    .name-label{font-size:.82rem;letter-spacing:.2em;font-weight:900;color:#bd8ac7}
-    .profile h2{margin:0;color:#9d66b4;font-size:2rem}
-    .dots{color:#d49acb;letter-spacing:.2em;font-size:1.1rem}
-    .intro{margin:8px 0 0;font-size:.93rem;color:#866c91}
-    .panel{
-      background:#fff8ff;border:3px solid #d9b9e7;border-radius:22px;
-      padding:18px 15px;box-shadow:0 5px 0 #c99bd9;text-align:center;
-    }
-    .panel h2{font-size:1.05rem;margin:0 0 12px;color:#a56db7}
-    .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
-    .chip{background:#f4e5fb;border:1px solid #e3c8ef;border-radius:999px;padding:5px 10px;font-size:.82rem;font-weight:700}
-    .panel .note{margin:14px 0 0;padding:12px 8px;background:#fff0f8;border-radius:14px;font-size:.86rem}
-    .bottom{margin-top:25px;text-align:center;color:#9879a7;font-size:.82rem}
-    .bottom span{color:#e18ac0}
-    @media(max-width:760px){
-      .layout{grid-template-columns:1fr;max-width:520px;margin:auto;gap:16px}
-      .profile{grid-row:1}
-      .side{grid-template-columns:repeat(3,1fr);gap:9px}
-      .nav-link{font-size:.88rem;padding:10px 4px}
-      .panel{grid-row:3}
-      .portrait{max-width:230px}
-    }
-    @media(max-width:390px){.side{grid-template-columns:1fr}.nav-link{padding:8px}}
+    body{margin:0;min-height:100vh;padding:24px 16px;background:repeating-linear-gradient(0deg,#e5d5f1 0 34px,#eadff4 34px 68px);color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif}
+    .stage{max-width:1000px;margin:auto;padding:22px;border:4px solid #d5a8d8;border-radius:28px;background:rgba(255,245,255,.88);box-shadow:0 8px 0 #c99aca;position:relative}
+    .stage:before,.stage:after{content:"";position:absolute;left:0;right:0;height:13px;background:radial-gradient(circle at 10px 0,#fff 0 7px,transparent 7.5px) repeat-x;background-size:22px 14px;opacity:.9}
+    .stage:before{top:8px}.stage:after{bottom:8px;transform:rotate(180deg)}
+    header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 8px 22px}
+    .logo{font-size:clamp(1.35rem,4vw,2.25rem);font-weight:900;letter-spacing:.08em;color:#a56fbb;text-shadow:2px 2px white}
+    nav{display:flex;gap:9px;flex-wrap:wrap}
+    nav a{font-size:.88rem;font-weight:800;color:var(--deep);background:#fff8fd;border:2px solid #dcb6df;border-radius:999px;padding:7px 13px;box-shadow:0 3px 0 #e6c8e8}
+    nav a:hover{background:#ffe1f2}
+    .layout{display:grid;grid-template-columns:.85fr 1.15fr .85fr;gap:18px;align-items:center}
+    .side{display:grid;gap:18px}
+    .sticker{background:#fff5fc;border:3px solid #d8addc;border-radius:18px;padding:17px;text-align:center;box-shadow:0 5px 0 #e5c6e8}
+    .sticker h2{font-size:1.05rem;margin:0 0 9px;color:#a66eb5}
+    .big-icon{font-size:2.5rem;line-height:1.4}
+    .sticker p{font-size:.88rem;line-height:1.7;margin:5px 0 0}
+    .pill{display:inline-block;margin:4px 2px;padding:4px 10px;border-radius:999px;background:#f8dff0;font-size:.8rem;font-weight:700}
+    .profile{background:#fff8ff;border:4px solid #d6a6d9;border-radius:30px;padding:13px;text-align:center;box-shadow:0 6px 0 #d9b5df;position:relative}
+    .profile:before{content:"🎀";position:absolute;top:-24px;left:18px;font-size:2.1rem;transform:rotate(-15deg)}
+    .portrait{height:205px;border:5px solid #e5bce5;border-radius:22px;background:linear-gradient(145deg,#f8dafa,#fce8f5 55%,#e4dafa);display:grid;place-items:center;overflow:hidden}
+    .portrait span{font-size:7rem;filter:drop-shadow(3px 4px 0 #e8b9dd)}
+    h1{font-size:1.8rem;margin:12px 0 2px;color:#a56db6}
+    .dots{color:#d69bc9;letter-spacing:5px;font-size:1rem}
+    .intro{font-size:.9rem;line-height:1.8;margin:8px 4px 10px}
+    .section-title{font-size:1.05rem;font-weight:900;margin:0 0 10px;color:#a56eb8}
+    .skill-row{display:flex;align-items:center;gap:8px;text-align:left;margin:8px 0;font-size:.88rem}
+    .skill-row b{min-width:62px}
+    .bar{height:9px;flex:1;background:#f1dff2;border-radius:99px;overflow:hidden}
+    .bar i{display:block;height:100%;background:#d995ca;border-radius:99px}
+    .quote{background:#f8e5f5;border:2px dashed #d9a9d7;border-radius:14px;padding:12px;font-size:.88rem;text-align:center}
+    footer{text-align:center;padding:22px 0 5px;font-size:.82rem;color:#9a78a2}
+    @media(max-width:760px){body{padding:12px 8px}.stage{padding:17px 12px}.layout{grid-template-columns:1fr;max-width:480px;margin:auto}.profile{grid-row:1}.side{grid-template-columns:1fr 1fr}.portrait{height:190px}header{flex-direction:column;text-align:center}}
+    @media(max-width:420px){.side{grid-template-columns:1fr}.portrait{height:175px}}
   </style>
 </head>
 <body>
-  <main class="page" id="home">
-    <header class="top">
-      <h1>♡ 林念君的可愛小天地 ♡</h1>
-      <p>WELCOME TO MY LITTLE PAGE ✧</p>
+  <div class="stage">
+    <header>
+      <div class="logo">♡ 林念君的小天地 ♡</div>
+      <nav aria-label="頁面導覽"><a href="#about">關於我</a><a href="#likes">我的興趣</a><a href="#skills">我的專長</a></nav>
     </header>
+    <main class="layout">
+      <div class="side">
+        <section class="sticker" id="likes">
+          <h2>♡ 我的興趣 ♡</h2>
+          <div class="big-icon">🎸 🏸 🧁</div>
+          <p>喜歡的日常小事</p>
+          <span class="pill">彈吉他</span><span class="pill">打羽球</span><span class="pill">烘焙</span>
+        </section>
+        <section class="sticker">
+          <h2>今天的心情</h2>
+          <div class="big-icon">🌷</div>
+          <p>保持可愛，也保持快樂！</p>
+        </section>
+      </div>
 
-    <div class="layout">
-      <nav class="side" aria-label="頁面導覽">
-        <a class="nav-link" href="#home">✿ 首頁</a>
-        <a class="nav-link" href="#hobbies">♪ 我的興趣</a>
-        <a class="nav-link" href="#skills">♡ 我的專長</a>
-      </nav>
-
-      <section class="profile" aria-label="個人介紹">
-        <div class="portrait" aria-label="可愛兔子風格裝飾插圖">
-          <span class="spark one">✦</span><span class="spark two">♡</span><span class="spark three">✧</span>
-          <div class="avatar" aria-hidden="true">🐰</div>
-        </div>
-        <div class="name-label">ABOUT ME</div>
-        <h2>林念君</h2>
-        <div class="dots">・・・・・・・・</div>
-        <p class="intro">喜歡音樂、運動和甜點！<br>也喜歡聽聽你的心裡話 ♡</p>
+      <section class="profile" id="about">
+        <div class="portrait" aria-label="可愛風格人物插畫裝飾"><span>🎀</span></div>
+        <h1>林念君</h1>
+        <div class="dots">••••••••••••</div>
+        <p class="intro">哈囉！歡迎來到我的小小世界。<br>喜歡音樂、甜點和生活中的小確幸，<br>也很樂意聽你分享心事 ♡</p>
+        <div class="quote">「用喜歡的事，讓每一天都閃閃發亮 ✨」</div>
       </section>
 
-      <aside class="panel" id="hobbies">
-        <h2>✿ 我的興趣 ✿</h2>
-        <div class="chips">
-          <span class="chip">🎸 彈吉他</span>
-          <span class="chip">🏸 打羽球</span>
-          <span class="chip">🧁 烘焙</span>
-        </div>
-        <div class="note" id="skills">
-          <strong>♡ 我的專長 ♡</strong><br>
-          🎤 唱歌<br>
-          🎶 彈吉他<br>
-          💌 傾聽別人的心裡話
-        </div>
-      </aside>
-    </div>
-
-    <footer class="bottom">今天也要帶著好心情！ <span>♥ ♥ ♥</span></footer>
-  </main>
+      <div class="side">
+        <section class="sticker" id="skills">
+          <h2>♡ 我的專長 ♡</h2>
+          <div class="skill-row"><b>🎤 唱歌</b><div class="bar"><i style="width:90%"></i></div></div>
+          <div class="skill-row"><b>🎸 吉他</b><div class="bar"><i style="width:85%"></i></div></div>
+          <div class="skill-row"><b>💌 傾聽</b><div class="bar"><i style="width:95%"></i></div></div>
+        </section>
+        <section class="sticker">
+          <h2>小小關於我</h2>
+          <div class="big-icon">💗</div>
+          <p>願意耐心聆聽別人的心裡話，給予真誠的陪伴。</p>
+        </section>
+      </div>
+    </main>
+    <footer>Made with ♡ by 林念君</footer>
+  </div>
 </body>
 </html>
