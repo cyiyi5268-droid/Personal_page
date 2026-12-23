@@ -50,7 +50,7 @@
       border: 5px solid #fff; outline: 1px solid #e4d9f0;
       font-size: 2.8rem; position: relative;
     }
-    .avatar:after { content: "✦"; position: absolute; right: -7px; top: 0; color: #e6a9c5; font-size: 1.35rem; }
+    .avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }\n    .avatar:after { content: "✦"; position: absolute; right: -7px; top: 0; color: #e6a9c5; font-size: 1.35rem; }
     .eyebrow { color: var(--purple); font-size: .76rem; font-weight: 800; letter-spacing: .18em; }
     h1 { margin: 5px 0 8px; font-size: clamp(2rem, 6vw, 2.8rem); letter-spacing: .08em; }
     .intro p { max-width: 520px; margin: 0 auto; color: var(--muted); }
@@ -109,7 +109,7 @@
 
     <main>
       <div class="intro" id="about">
-        <div class="avatar" aria-hidden="true">🌷</div>
+        <div class="avatar"><img src="./IMG_5180.PNG" alt="林念君的個人照片"></div>
         <div class="eyebrow">HELLO, NICE TO MEET YOU</div>
         <h1>林念君</h1>
         <p>喜歡音樂、運動和甜點，也喜歡認真聽每一個故事。<span class="tiny-heart">♡</span></p>
