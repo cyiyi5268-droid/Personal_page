@@ -3,109 +3,123 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="林念君的可愛個人介紹小天地。">
-  <title>林念君的小小星球 ♡</title>
+  <meta name="description" content="林念君的可愛個人介紹頁。">
+  <title>林念君的可愛小天地 ♡</title>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;600;700;900&display=swap');
     :root {
-      --pink:#ff9db7; --hot:#ef7097; --yellow:#ffe38a; --mint:#b9e8d5;
-      --lav:#d9cafa; --ink:#55475b; --paper:#fff9f5; --white:#fff;
+      --purple:#a879c5; --deep:#80549b; --pink:#ee9bcf;
+      --pale:#fff1fb; --lav:#eadcf5; --line:#d9b9e7; --ink:#72527f;
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{margin:0;background-color:var(--paper);color:var(--ink);font-family:'Nunito','Noto Sans TC',sans-serif;line-height:1.8;overflow-x:hidden}
-    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.32;background-image:radial-gradient(#f6bfd0 1.2px,transparent 1.2px);background-size:22px 22px;z-index:-1}
-    a{color:inherit;text-decoration:none}
-    .wrap{width:min(1080px,calc(100% - 38px));margin:auto}
-    header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
-    .logo{font-weight:900;font-size:1.1rem;color:var(--hot);background:white;border:2px solid #ffd4df;padding:7px 17px;border-radius:999px;box-shadow:3px 4px 0 #f9dce4;transform:rotate(-2deg)}
-    nav{display:flex;gap:10px;flex-wrap:wrap}
-    nav a{font-weight:800;font-size:.9rem;background:white;border:2px solid #f6e3e7;padding:7px 15px;border-radius:999px;transition:.2s}
-    nav a:hover{background:var(--yellow);transform:translateY(-3px)}
-    .hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:36px;padding:54px 0 78px}
-    .tag{display:inline-block;background:var(--mint);padding:5px 16px;border-radius:999px;font-size:.82rem;font-weight:900;letter-spacing:.08em;transform:rotate(-2deg)}
-    h1{font-size:clamp(3.1rem,8vw,5.8rem);line-height:1.18;margin:18px 0 12px;font-weight:900;letter-spacing:.04em}
-    h1 span{color:var(--hot);text-shadow:3px 3px 0 #ffe0e9}
-    .hero p{font-size:1.08rem;color:#796c7e;max-width:490px}
-    .bubble{display:inline-block;margin-top:12px;background:var(--yellow);padding:9px 18px;border-radius:18px 18px 18px 4px;font-weight:800;transform:rotate(1deg)}
-    .hero-picture{min-height:390px;border:5px solid white;border-radius:48% 48% 42% 42%;background:linear-gradient(145deg,#ffe0e8,#fce9b6 58%,#d5f1e4);box-shadow:9px 10px 0 #f7cbd7;display:grid;place-items:center;position:relative;overflow:hidden}
-    .hero-picture:before,.hero-picture:after{content:"";position:absolute;border:3px dashed rgba(255,255,255,.8);border-radius:50%;width:280px;height:280px}
-    .hero-picture:after{width:340px;height:340px}
-    .character{z-index:1;font-size:9rem;filter:drop-shadow(4px 7px 0 rgba(120,80,100,.12));animation:bob 3s ease-in-out infinite}
-    .spark{position:absolute;z-index:2;font-size:2rem;animation:twinkle 2s infinite alternate}
-    .s1{top:17%;left:17%}.s2{right:15%;top:25%;animation-delay:.6s}.s3{bottom:19%;left:20%;animation-delay:1s}
-    .pic-label{position:absolute;bottom:20px;background:white;padding:5px 18px;border-radius:999px;font-size:.8rem;font-weight:900;letter-spacing:.12em;z-index:3;color:var(--hot)}
-    @keyframes bob{50%{transform:translateY(-12px) rotate(4deg)}}
-    @keyframes twinkle{to{transform:rotate(18deg) scale(1.25)}}
-    section{padding:55px 0}
-    .heading{text-align:center;margin-bottom:28px}
-    .heading .mini{font-size:.78rem;font-weight:900;letter-spacing:.16em;color:var(--hot)}
-    h2{font-size:2.1rem;margin:2px 0 3px;font-weight:900}
-    .heading p{margin:0;color:#897b8d}
-    .about-box{max-width:800px;margin:auto;background:white;border:3px solid #f9d8e1;border-radius:28px;padding:28px 34px;box-shadow:6px 7px 0 #f9e7eb;position:relative}
-    .about-box:before{content:"♡";position:absolute;right:22px;top:-27px;background:var(--pink);color:white;border:4px solid var(--paper);border-radius:50%;width:48px;height:48px;display:grid;place-items:center;font-size:1.5rem}
-    .about-box p{margin:0;text-align:center;color:#756979}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-    .card{background:white;border:3px solid var(--outline);border-radius:26px;padding:25px 22px;text-align:center;box-shadow:5px 6px 0 var(--shadow);transition:transform .2s}
-    .card:hover{transform:translateY(-7px) rotate(-1deg)}
-    .card .emoji{font-size:3.2rem;display:inline-grid;place-items:center;width:94px;height:94px;background:var(--soft);border-radius:50%;margin-bottom:8px}
-    .card h3{font-size:1.25rem;margin:4px 0;font-weight:900}
-    .card p{margin:0;color:#827586;font-size:.93rem}
-    .pink{--outline:#ffd0dc;--shadow:#ffe5eb;--soft:#fff0f4}
-    .yellow{--outline:#f5dfa0;--shadow:#fff0c5;--soft:#fff8df}
-    .mint{--outline:#c4e9d9;--shadow:#dff4e9;--soft:#edfaf3}
-    .lav{--outline:#ded0f6;--shadow:#eee6ff;--soft:#f5f0ff}
-    .quote{max-width:760px;margin:36px auto 0;text-align:center;background:#fff0f4;border:2px dashed #f4a9bf;border-radius:22px;padding:20px;font-weight:800;color:#bd6481}
-    footer{text-align:center;padding:35px 0 45px;color:#9a8493;font-size:.88rem}
-    .footer-heart{color:var(--hot);font-size:1.1rem}
-    @media(max-width:700px){header{flex-direction:column;gap:16px}.hero{grid-template-columns:1fr;padding:35px 0 50px;gap:25px}.hero-picture{min-height:290px}.character{font-size:7rem}.cards{grid-template-columns:1fr}.card{min-height:0}section{padding:40px 0}.about-box{padding:25px 22px}nav{justify-content:center}}
+    body{
+      margin:0; min-height:100vh; color:var(--ink);
+      font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;
+      background:linear-gradient(135deg,#e9d9f4,#f9e8f7 55%,#e6e3f7);
+      line-height:1.7;
+    }
+    body:before{
+      content:"";position:fixed;inset:0;pointer-events:none;opacity:.38;
+      background-image:radial-gradient(#fff 2px,transparent 2px);background-size:24px 24px;
+    }
+    .page{position:relative;width:min(980px,calc(100% - 32px));margin:0 auto;padding:24px 0 30px}
+    .top{text-align:center;margin-bottom:20px}
+    .top h1{margin:0;color:#fff;text-shadow:2px 3px 0 #c99bd9;font-size:clamp(1.8rem,5vw,2.8rem);letter-spacing:.08em}
+    .top p{margin:2px 0;color:#916eaa;font-size:.9rem;font-weight:700}
+    .layout{display:grid;grid-template-columns:190px minmax(280px,1fr) 210px;gap:18px;align-items:center}
+    .side{display:grid;gap:14px}
+    .nav-link{
+      display:block;text-align:center;padding:14px 10px;background:#fff8ff;
+      border:3px solid #d9b4e8;border-radius:16px;color:#9865ac;
+      box-shadow:0 5px 0 #c99bd9;font-weight:900;font-size:1.05rem;
+      transition:transform .18s,background .18s;
+    }
+    .nav-link:nth-child(2){background:#fff8e9;border-color:#f0c9a6;color:#b78368;box-shadow:0 5px 0 #e7bd9e}
+    .nav-link:nth-child(3){background:#f5f0ff}
+    .nav-link:hover{transform:translateY(-3px)}
+    .profile{
+      background:rgba(255,249,255,.94);border:4px solid #d8b2e7;border-radius:34px;
+      padding:18px 22px 24px;text-align:center;box-shadow:0 8px 0 #c99bd9;
+    }
+    .portrait{
+      width:min(100%,270px);aspect-ratio:1/1;margin:0 auto 14px;
+      border:5px solid #fff;border-radius:27px;background:linear-gradient(145deg,#f7c8e8,#e2c9f5 60%,#c9d8f4);
+      display:grid;place-items:center;position:relative;overflow:hidden;
+      box-shadow:0 0 0 3px #dcb9e8;
+    }
+    .portrait:before,.portrait:after{content:"";position:absolute;background:#fff8; border-radius:50%}
+    .portrait:before{width:190px;height:190px;top:35px;left:calc(50% - 95px)}
+    .portrait:after{width:230px;height:35px;bottom:20px}
+    .avatar{position:relative;z-index:1;font-size:7rem;filter:drop-shadow(2px 4px 0 #b987c7)}
+    .portrait .spark{position:absolute;z-index:2;color:white;font-size:1.7rem}
+    .spark.one{top:18px;left:20px}.spark.two{right:18px;top:45px}.spark.three{bottom:48px;left:22px}
+    .name-label{font-size:.82rem;letter-spacing:.2em;font-weight:900;color:#bd8ac7}
+    .profile h2{margin:0;color:#9d66b4;font-size:2rem}
+    .dots{color:#d49acb;letter-spacing:.2em;font-size:1.1rem}
+    .intro{margin:8px 0 0;font-size:.93rem;color:#866c91}
+    .panel{
+      background:#fff8ff;border:3px solid #d9b9e7;border-radius:22px;
+      padding:18px 15px;box-shadow:0 5px 0 #c99bd9;text-align:center;
+    }
+    .panel h2{font-size:1.05rem;margin:0 0 12px;color:#a56db7}
+    .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
+    .chip{background:#f4e5fb;border:1px solid #e3c8ef;border-radius:999px;padding:5px 10px;font-size:.82rem;font-weight:700}
+    .panel .note{margin:14px 0 0;padding:12px 8px;background:#fff0f8;border-radius:14px;font-size:.86rem}
+    .bottom{margin-top:25px;text-align:center;color:#9879a7;font-size:.82rem}
+    .bottom span{color:#e18ac0}
+    @media(max-width:760px){
+      .layout{grid-template-columns:1fr;max-width:520px;margin:auto;gap:16px}
+      .profile{grid-row:1}
+      .side{grid-template-columns:repeat(3,1fr);gap:9px}
+      .nav-link{font-size:.88rem;padding:10px 4px}
+      .panel{grid-row:3}
+      .portrait{max-width:230px}
+    }
+    @media(max-width:390px){.side{grid-template-columns:1fr}.nav-link{padding:8px}}
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <a class="logo" href="#top">♡ NIAN-JUN's WORLD</a>
-      <nav aria-label="主要導覽">
-        <a href="#about">關於我</a><a href="#hobbies">我的興趣</a><a href="#skills">我的專長</a>
-      </nav>
+  <main class="page" id="home">
+    <header class="top">
+      <h1>♡ 林念君的可愛小天地 ♡</h1>
+      <p>WELCOME TO MY LITTLE PAGE ✧</p>
     </header>
-    <main>
-      <section class="hero" id="top">
-        <div>
-          <span class="tag">✿ HELLO, NICE TO MEET YOU ✿</span>
-          <h1>嗨嗨！<br>我是<span>林念君</span> ♡</h1>
-          <p>歡迎來到我的可愛小星球！這裡有音樂、甜點、運動，還有滿滿的快樂和溫暖 ฅ՞•ﻌ•՞ฅ</p>
-          <span class="bubble">今天也要開心喔！ ✨</span>
+
+    <div class="layout">
+      <nav class="side" aria-label="頁面導覽">
+        <a class="nav-link" href="#home">✿ 首頁</a>
+        <a class="nav-link" href="#hobbies">♪ 我的興趣</a>
+        <a class="nav-link" href="#skills">♡ 我的專長</a>
+      </nav>
+
+      <section class="profile" aria-label="個人介紹">
+        <div class="portrait" aria-label="可愛兔子風格裝飾插圖">
+          <span class="spark one">✦</span><span class="spark two">♡</span><span class="spark three">✧</span>
+          <div class="avatar" aria-hidden="true">🐰</div>
         </div>
-        <div class="hero-picture" aria-label="可愛小熊與星星裝飾">
-          <span class="spark s1">✦</span><span class="spark s2">♡</span><span class="spark s3">✧</span>
-          <div class="character">🐻‍❄️</div>
-          <div class="pic-label">MY HAPPY LITTLE PLANET</div>
+        <div class="name-label">ABOUT ME</div>
+        <h2>林念君</h2>
+        <div class="dots">・・・・・・・・</div>
+        <p class="intro">喜歡音樂、運動和甜點！<br>也喜歡聽聽你的心裡話 ♡</p>
+      </section>
+
+      <aside class="panel" id="hobbies">
+        <h2>✿ 我的興趣 ✿</h2>
+        <div class="chips">
+          <span class="chip">🎸 彈吉他</span>
+          <span class="chip">🏸 打羽球</span>
+          <span class="chip">🧁 烘焙</span>
         </div>
-      </section>
-      <section id="about">
-        <div class="heading"><div class="mini">ABOUT ME ♡</div><h2>關於我</h2><p>偷偷介紹一下自己！</p></div>
-        <div class="about-box"><p>我是林念君！我喜歡用唱歌和吉他記錄生活，也喜歡打羽球、享受運動的活力，還有烘焙時甜甜的幸福感。我是一個願意傾聽的人，喜歡聽聽大家的心事，希望能用真誠的陪伴，讓身邊的人感受到溫暖。很高興認識你！</p></div>
-      </section>
-      <section id="hobbies">
-        <div class="heading"><div class="mini">MY FAVORITE THINGS ♡</div><h2>我的興趣</h2><p>日常生活中的快樂來源！</p></div>
-        <div class="cards">
-          <article class="card pink"><div class="emoji">🎸</div><h3>彈吉他</h3><p>喜歡讓指尖跟著音符跳舞，用旋律收藏每一份好心情。</p></article>
-          <article class="card yellow"><div class="emoji">🏸</div><h3>打羽球</h3><p>享受揮拍和奔跑的時光，流流汗、動一動，活力滿滿！</p></article>
-          <article class="card mint"><div class="emoji">🧁</div><h3>烘焙</h3><p>喜歡把材料變成可愛又美味的甜點，分享甜甜的幸福。</p></article>
+        <div class="note" id="skills">
+          <strong>♡ 我的專長 ♡</strong><br>
+          🎤 唱歌<br>
+          🎶 彈吉他<br>
+          💌 傾聽別人的心裡話
         </div>
-      </section>
-      <section id="skills">
-        <div class="heading"><div class="mini">THINGS I AM GOOD AT ♡</div><h2>我的專長</h2><p>每個小小的擅長，都是我的閃閃發光！</p></div>
-        <div class="cards">
-          <article class="card lav"><div class="emoji">🎤</div><h3>唱歌</h3><p>用歌聲表達心情，享受音樂帶來的感動與快樂。</p></article>
-          <article class="card pink"><div class="emoji">🎼</div><h3>彈吉他</h3><p>喜歡抱著吉他彈奏，讓喜歡的歌曲有自己的味道。</p></article>
-          <article class="card yellow"><div class="emoji">💌</div><h3>傾聽心事</h3><p>願意耐心聽別人的心裡話，給予理解、支持和陪伴。</p></article>
-        </div>
-        <div class="quote">「用音樂分享快樂，用溫柔傾聽心事 ♡」</div>
-      </section>
-    </main>
-    <footer>Made with <span class="footer-heart">♥</span> by 林念君 · 2026</footer>
-  </div>
+      </aside>
+    </div>
+
+    <footer class="bottom">今天也要帶著好心情！ <span>♥ ♥ ♥</span></footer>
+  </main>
 </body>
 </html>
