@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="林念君的個人介紹頁，分享音樂、運動、烘焙與生活。">
+  <title>林念君｜我的個人小天地</title>
+  <style>
+    :root {
+      --ink: #26352f;
+      --muted: #66766d;
+      --green: #527765;
+      --cream: #fbf8f0;
+      --peach: #f2d8c8;
+      --line: rgba(38, 53, 47, .12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--cream);
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.8;
+    }
+    a { color: inherit; text-decoration: none; }
+    .page { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 24px 0; }
+    .brand { font-weight: 800; letter-spacing: .08em; }
+    nav { display: flex; gap: 24px; color: var(--muted); font-size: .92rem; }
+    nav a:hover { color: var(--green); }
+    .hero {
+      min-height: 570px; display: grid; grid-template-columns: 1.15fr .85fr;
+      align-items: center; gap: 48px; padding: 54px 0 76px;
+    }
+    .eyebrow { color: var(--green); font-size: .82rem; font-weight: 700; letter-spacing: .18em; }
+    h1 { margin: 12px 0; font-size: clamp(3.2rem, 8vw, 6rem); line-height: 1.15; letter-spacing: .04em; }
+    .hero p { max-width: 520px; color: var(--muted); font-size: 1.08rem; }
+    .hero-art {
+      min-height: 390px; border-radius: 48% 48% 28px 28px;
+      background: linear-gradient(145deg, #e8cbb8, #f5e7d8 58%, #d9e2d5);
+      display: grid; place-items: center; position: relative; overflow: hidden;
+    }
+    .hero-art::before, .hero-art::after { content: ""; position: absolute; border: 1px solid rgba(255,255,255,.65); border-radius: 50%; }
+    .hero-art::before { width: 260px; height: 260px; }
+    .hero-art::after { width: 330px; height: 330px; }
+    .music-note { z-index: 1; font-size: 8rem; color: #527765; transform: rotate(-10deg); }
+    .art-caption { position: absolute; bottom: 25px; z-index: 1; color: #496254; letter-spacing: .12em; font-size: .8rem; }
+    section { padding: 58px 0; }
+    .section-heading { margin-bottom: 28px; }
+    .section-heading h2 { margin: 4px 0; font-size: 2rem; }
+    .section-heading p { margin: 0; color: var(--muted); }
+    .about { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .about-card { max-width: 760px; padding: 30px 34px; border-radius: 22px; background: #fffdf8; box-shadow: 0 12px 40px rgba(50,65,55,.05); }
+    .about-card p { margin: 0; color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { padding: 26px; min-height: 205px; border: 1px solid var(--line); border-radius: 20px; background: rgba(255,255,255,.55); transition: transform .2s, box-shadow .2s; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 14px 30px rgba(50,65,55,.08); }
+    .emoji { font-size: 2rem; }
+    .card h3 { margin: 12px 0 4px; }
+    .card p { margin: 0; color: var(--muted); font-size: .94rem; }
+    .quote { margin: 38px 0 0; padding: 26px 30px; border-left: 4px solid var(--green); background: #edf1e9; border-radius: 0 16px 16px 0; color: #496254; font-size: 1.12rem; }
+    footer { margin-top: 30px; padding: 30px 0 42px; border-top: 1px solid var(--line); color: var(--muted); text-align: center; font-size: .88rem; }
+    @media (max-width: 700px) {
+      header { align-items: flex-start; gap: 12px; flex-direction: column; }
+      nav { gap: 16px; flex-wrap: wrap; }
+      .hero { grid-template-columns: 1fr; gap: 24px; padding-top: 34px; }
+      .hero-art { min-height: 280px; }
+      .cards { grid-template-columns: 1fr; }
+      section { padding: 42px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <a class="brand" href="#top">LIN NIAN-JUN ✳</a>
+      <nav aria-label="主要導覽">
+        <a href="#about">關於我</a>
+        <a href="#hobbies">興趣</a>
+        <a href="#skills">專長</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div>
+          <div class="eyebrow">WELCOME TO MY LITTLE WORLD</div>
+          <h1>嗨，我是<br>林念君。</h1>
+          <p>喜歡用音樂記錄心情，用運動享受活力，也喜歡在烘焙的香氣裡，感受生活的小確幸。</p>
+        </div>
+        <div class="hero-art" aria-label="音樂主題裝飾圖">
+          <div class="music-note">♫</div>
+          <div class="art-caption">MUSIC · LIFE · JOY</div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="section-heading">
+          <div class="eyebrow">A LITTLE ABOUT ME</div>
+          <h2>關於我</h2>
+        </div>
+        <div class="about-card">
+          <p>我是林念君！我喜歡接觸不同的事物，從彈奏吉他、唱歌，到打羽球和親手製作甜點，每一種體驗都讓日常生活變得更豐富。我也很樂意傾聽別人的心裡話，希望能用真誠與陪伴，為身邊的人帶來溫暖。</p>
+        </div>
+      </section>
+
+      <section id="hobbies">
+        <div class="section-heading">
+          <div class="eyebrow">THINGS I LOVE</div>
+          <h2>我的興趣</h2>
+          <p>生活裡的三種快樂。</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="emoji" aria-hidden="true">🎸</div>
+            <h3>彈吉他</h3>
+            <p>享受和弦與旋律交織的時光，讓音樂說出心裡的感受。</p>
+          </article>
+          <article class="card">
+            <div class="emoji" aria-hidden="true">🏸</div>
+            <h3>打羽球</h3>
+            <p>揮拍、跑動、流汗，在運動中釋放壓力、補充活力。</p>
+          </article>
+          <article class="card">
+            <div class="emoji" aria-hidden="true">🧁</div>
+            <h3>烘焙</h3>
+            <p>喜歡從食材開始慢慢創作，把甜甜的心意分享給大家。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="section-heading">
+          <div class="eyebrow">MY STRENGTHS</div>
+          <h2>我的專長</h2>
+          <p>用喜歡的事，分享自己的溫度。</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="emoji" aria-hidden="true">🎤</div>
+            <h3>唱歌</h3>
+            <p>用歌聲傳遞情緒，享受每一次開口唱歌的瞬間。</p>
+          </article>
+          <article class="card">
+            <div class="emoji" aria-hidden="true">🎶</div>
+            <h3>彈吉他</h3>
+            <p>讓指尖流動出旋律，為喜歡的歌曲增添自己的風格。</p>
+          </article>
+          <article class="card">
+            <div class="emoji" aria-hidden="true">💛</div>
+            <h3>傾聽與陪伴</h3>
+            <p>願意耐心聽別人分享心事，理解感受，給予真誠的陪伴。</p>
+          </article>
+        </div>
+        <blockquote class="quote">「用音樂分享快樂，用傾聽接住心情，讓每一天都多一點溫柔。」</blockquote>
+      </section>
+    </main>
+
+    <footer>© 2026 林念君 · Made with ♡</footer>
+  </div>
+</body>
+</html>
